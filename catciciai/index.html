@@ -95,6 +95,18 @@
   .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
   .orig-link{background:var(--cat-accent);color:var(--cat-bg);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
   .empty{display:none;text-align:center;color:var(--dim);padding:40px 0;font-size:14px}
+  /* Per-card question box */
+  .askbox{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+  .askbox label{display:block;font-size:13px;font-weight:600;color:var(--cat-accent);margin-bottom:8px}
+  .askrow{display:flex;gap:8px;align-items:flex-start}
+  .ask-input{flex:1;min-width:0;width:100%;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);padding:9px 12px;font-size:14px;line-height:1.6;font-family:inherit;resize:vertical;min-height:44px}
+  .ask-input::placeholder{color:var(--dim)}
+  .ask-input:focus{outline:2px solid var(--cat-accent);outline-offset:1px;border-color:var(--cat-accent)}
+  .ask-btn{flex:none;border:none;background:var(--cat-accent);color:var(--cat-bg);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer;min-height:44px;white-space:nowrap}
+  .ask-btn:active{opacity:.85}
+  .askhint{margin:6px 0 0;font-size:12px;color:var(--dim);line-height:1.6}
+  .askdone{margin:4px 0 0;font-size:13px;color:var(--cat-accent);font-weight:600;line-height:1.6;min-height:1em}
+  @media(max-width:560px){.askrow{flex-direction:column}.ask-btn{width:100%}}
   footer{margin-top:40px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
   @media(max-width:560px){.brand{font-size:26px}.card{padding:16px}.srcmeta{margin-left:0;width:100%}}
 </style>
@@ -109,16 +121,16 @@
 
   <h1 class="brand serif">cat<span>cici</span>ai <span style="font-size:15px;color:var(--dim);font-family:system-ui,sans-serif;font-weight:400">公开版</span></h1>
   <p class="sub">最新 AI 资讯 — 国内外都要，中国重点看 Kimi、豆包、DeepSeek、WorkBuddy。内容与个人版相同，在任何浏览器打开就能看。</p>
-  <p class="status" id="statusLine">上次同步 <strong>2026-12-06 08:20</strong> 更新 · 新增 7 条 · 共 <strong>282</strong> 条</p>
+  <p class="status" id="statusLine">上次同步 <strong>2026-12-07 08:20</strong> 更新 · 新增 5 条 · 共 <strong>297</strong> 条</p>
 
   <section aria-label="今日头条">
     <h2 class="serif">今日头条</h2>
     <div class="digest"><ol>
-        <li><a href="https://inforcapital.com/news/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-panthalassa-more/" target="_blank" rel="noopener"><span class="num">1</span><span class="dtitle">AI公司Cognition与Baseten完成数十亿美元融资<span class="dcat">投融资</span></span></a></li>
-        <li><a href="https://aistartupsnews.com/news/baseten-s-3b-round-caps-a-record-week-for-ai-infrastructure-funding/" target="_blank" rel="noopener"><span class="num">2</span><span class="dtitle">Baseten完成30亿美元G轮融资，AI基础设施迎来纪录融资周<span class="dcat">投融资</span></span></a></li>
-        <li><a href="https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-panthalassa-more/" target="_blank" rel="noopener"><span class="num">3</span><span class="dtitle">Cognition与Baseten合计宣布逾60亿美元融资<span class="dcat">投融资</span></span></a></li>
-        <li><a href="https://engineerine.com/china-fuxi-tactical-ai-humanoid-military-support-robot/" target="_blank" rel="noopener"><span class="num">4</span><span class="dtitle">中国推出可指挥四足“机器狼”的全尺寸战术人形机器人Fuxi<span class="dcat">机器人</span></span></a></li>
-        <li><a href="https://www.superhuman.ai/p/robotics-special-openmind-puts-the-human-in-humanoid" target="_blank" rel="noopener"><span class="num">5</span><span class="dtitle">OpenMind将活体人脑神经元接入人形机器人Iris<span class="dcat">机器人</span></span></a></li>
+        <li><a href="https://i10x.ai/news/ai-funding-deals-this-week-cognition-baseten-discovery-loop-dec-6-2026" target="_blank" rel="noopener"><span class="num">1</span><span class="dtitle">本周AI融资：Cognition融资30亿美元估值780亿美元，Baseten同获30亿美元<span class="dcat">投融资</span></span></a></li>
+        <li><a href="https://theworldofai.org/this-week-in-ai/2026-w49/" target="_blank" rel="noopener"><span class="num">2</span><span class="dtitle">本周企业AI：Anthropic推迟下一代模型预训练并呼吁放缓<span class="dcat">大模型</span></span></a></li>
+        <li><a href="https://www.thecodew.com/2026/12/autonomous-robotics-watch-december-5.html" target="_blank" rel="noopener"><span class="num">3</span><span class="dtitle">实体AI从演示走向商业部署：地平线发布三款机器人基础模型，小鹏IRON瞄准2027年上市<span class="dcat">机器人</span></span></a></li>
+        <li><a href="https://www.aijurium.com/daily-summary/2026/12/04/humans-must-stay-control" target="_blank" rel="noopener"><span class="num">4</span><span class="dtitle">全球AI治理动态：澳大利亚拟补偿AI训练版权方，中国就AI数据规则征求意见<span class="dcat">政策法规</span></span></a></li>
+        <li><a href="https://betabriefing.ai/channels/the-quorum-room/briefings/2026-12-04/" target="_blank" rel="noopener"><span class="num">5</span><span class="dtitle">英国FCA就金融智能体AI发出强硬警告：高级管理人员须对自动化结果负责<span class="dcat">政策法规</span></span></a></li>
     </ol></div>
   </section>
 
@@ -150,6 +162,171 @@
   </section>
 
 <main id="list" style="margin-top:16px">
+  <article class="card cat-funding" data-id="297" data-cat="funding" data-region="global" data-fetched="1796601600000" data-text="本周ai融资：cognition融资30亿美元估值780亿美元，baseten同获30亿美元 11月30日至12月6日的一周内，ai融资向运行或修复ai智能体的软件集中，cognition融资30亿美元，估值达780亿美元，其devin产品的年化收入已超过14亿美元，高于9月的近9亿美元。推理公司baseten同样融资30亿美元，估值300亿美元，其g轮融资涉及260亿美元和300亿美元两个估值。杰夫·迪恩创立仅三个月、拥有43名员工且尚无产品的discovery loop完成了12亿美元种子轮融资，aikido则以40亿美元估值融资3亿7千万美元。 i10x.ai">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">投融资</span><span class="region">全球</span><span class="badge">重要</span><span class="srcmeta">i10x.ai · 23 小时前</span></div>
+      <h3>本周AI融资：Cognition融资30亿美元估值780亿美元，Baseten同获30亿美元</h3>
+      <p class="orig">原标题：AI Funding This Week: Cognition, Baseten (Nov 30 to Dec 6) - i10X News</p>
+      <p class="summary">11月30日至12月6日的一周内，AI融资向运行或修复AI智能体的软件集中，Cognition融资30亿美元，估值达780亿美元，其Devin产品的年化收入已超过14亿美元，高于9月的近9亿美元。推理公司Baseten同样融资30亿美元，估值300亿美元，其G轮融资涉及260亿美元和300亿美元两个估值。杰夫·迪恩创立仅三个月、拥有43名员工且尚无产品的Discovery Loop完成了12亿美元种子轮融资，Aikido则以40亿美元估值融资3亿7千万美元。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://i10x.ai/news/ai-funding-deals-this-week-cognition-baseten-discovery-loop-dec-6-2026" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-policy" data-id="296" data-cat="policy" data-region="global" data-fetched="1796601600000" data-text="全球ai治理动态：澳大利亚拟补偿ai训练版权方，中国就ai数据规则征求意见 澳大利亚人工智能联合特别委员会于11月24日提交报告，提出46项建议，包括在ai训练使用相关素材时向艺术家和版权方支付补偿，并建议将ai安全研究所的资金至少增加十倍，立法草案预计于2027年初出台。中国国家数据局于11月27日发布关于ai数据规则的征求意见稿，征求意见期为11月26日至12月6日，允许数据权利人依法使用或提供合法获得的数据用于训练和推理，并鼓励ai企业为高质量数据付费。同期报道还提到，日本政府ai战略小组提出了法案修正草案。 www.aijurium.com">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">政策法规</span><span class="region">全球</span><span class="srcmeta">www.aijurium.com · 2026-12-04</span></div>
+      <h3>全球AI治理动态：澳大利亚拟补偿AI训练版权方，中国就AI数据规则征求意见</h3>
+      <p class="orig">原标题：Humans Must Stay in Control</p>
+      <p class="summary">澳大利亚人工智能联合特别委员会于11月24日提交报告，提出46项建议，包括在AI训练使用相关素材时向艺术家和版权方支付补偿，并建议将AI安全研究所的资金至少增加十倍，立法草案预计于2027年初出台。中国国家数据局于11月27日发布关于AI数据规则的征求意见稿，征求意见期为11月26日至12月6日，允许数据权利人依法使用或提供合法获得的数据用于训练和推理，并鼓励AI企业为高质量数据付费。同期报道还提到，日本政府AI战略小组提出了法案修正草案。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://www.aijurium.com/daily-summary/2026/12/04/humans-must-stay-control" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-policy" data-id="295" data-cat="policy" data-region="global" data-fetched="1796601600000" data-text="英国fca就金融智能体ai发出强硬警告：高级管理人员须对自动化结果负责 英国金融行为监管局于12月3日发布行业声明，明确将高级管理人员行为准则适用于自主多步骤执行流程，并启动智能体政策冲刺。监管机构强调，涉及发起交易或转移资金的智能体工作流完全适用支付服务、信贷经纪和咨询等现有监管边界，且高级管理人员对自动化结果承担不可推卸的责任。简报还提到，美国司法部同期明确了ai智能体部署者的个人责任规则，lido则转向主动信贷市场管理。 betabriefing.ai">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">政策法规</span><span class="region">全球</span><span class="srcmeta">betabriefing.ai · 2026-12-04</span></div>
+      <h3>英国FCA就金融智能体AI发出强硬警告：高级管理人员须对自动化结果负责</h3>
+      <p class="orig">原标题：Friday, December 4, 2026</p>
+      <p class="summary">英国金融行为监管局于12月3日发布行业声明，明确将高级管理人员行为准则适用于自主多步骤执行流程，并启动智能体政策冲刺。监管机构强调，涉及发起交易或转移资金的智能体工作流完全适用支付服务、信贷经纪和咨询等现有监管边界，且高级管理人员对自动化结果承担不可推卸的责任。简报还提到，美国司法部同期明确了AI智能体部署者的个人责任规则，Lido则转向主动信贷市场管理。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://betabriefing.ai/channels/the-quorum-room/briefings/2026-12-04/" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-models" data-id="294" data-cat="models" data-region="global" data-fetched="1796601600000" data-text="本周企业ai：anthropic推迟下一代模型预训练并呼吁放缓 本周企业ai的头条是，anthropic首席执行官达里奥·阿莫迪在11月30日的文章中宣布，公司已将下一代模型的预训练推迟至1月，并呼吁放缓ai发展。该周统计涵盖11月30日至12月6日，共收录2002条头条新闻和441条厂商公告，另一条受关注的消息是用户测试meta购物智能体muse时，在节省开支与隐私信任之间进行权衡。 theworldofai.org">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">大模型</span><span class="region">全球</span><span class="badge">重要</span><span class="srcmeta">theworldofai.org · 23 小时前</span></div>
+      <h3>本周企业AI：Anthropic推迟下一代模型预训练并呼吁放缓</h3>
+      <p class="orig">原标题：This Week in Enterprise AI: Top Announcements, Nov 30-Dec 6</p>
+      <p class="summary">本周企业AI的头条是，Anthropic首席执行官达里奥·阿莫迪在11月30日的文章中宣布，公司已将下一代模型的预训练推迟至1月，并呼吁放缓AI发展。该周统计涵盖11月30日至12月6日，共收录2002条头条新闻和441条厂商公告，另一条受关注的消息是用户测试Meta购物智能体Muse时，在节省开支与隐私信任之间进行权衡。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://theworldofai.org/this-week-in-ai/2026-w49/" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-robots" data-id="293" data-cat="robots" data-region="global" data-fetched="1796601600000" data-text="实体ai从演示走向商业部署：地平线发布三款机器人基础模型，小鹏iron瞄准2027年上市 12月5日的机器人观察指出，行业正从演示走向商业部署，地平线发布了覆盖空间感知、操作与全身控制的三款机器人基础模型loft、holobrain-0.5和holomotion-2，并在宇树g1平台上完成验证。小鹏公布了人形机器人iron的商业化策略，目标2027年上市，定价预计超过30万元。同期内容还包括serve robotics在全国扩张、中国实施新的机器人出口管制，以及现代公布人机协作战略。 www.thecodew.com">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">机器人</span><span class="region">全球</span><span class="badge">重要</span><span class="srcmeta">www.thecodew.com · 2026-12</span></div>
+      <h3>实体AI从演示走向商业部署：地平线发布三款机器人基础模型，小鹏IRON瞄准2027年上市</h3>
+      <p class="orig">原标题：Autonomous &amp; Robotics Watch: Physical AI Economy Arrives, Robotics Moves from Demo to Commercial Deployment</p>
+      <p class="summary">12月5日的机器人观察指出，行业正从演示走向商业部署，地平线发布了覆盖空间感知、操作与全身控制的三款机器人基础模型LoFT、HoloBrain-0.5和HoloMotion-2，并在宇树G1平台上完成验证。小鹏公布了人形机器人IRON的商业化策略，目标2027年上市，定价预计超过30万元。同期内容还包括Serve Robotics在全国扩张、中国实施新的机器人出口管制，以及现代公布人机协作战略。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://www.thecodew.com/2026/12/autonomous-robotics-watch-december-5.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-funding" data-id="292" data-cat="funding" data-region="china" data-fetched="1796558204176" data-text="硬科技融资周报：影微创新半年融资超20亿元，ai赛道节奏加快 投融周报显示，江苏无锡端侧ai芯片公司影微创新半年累计融资超过20亿元，单轮融资超过10亿元，其c轮由诚通深改领投。奇算光启近期完成新一轮超过5亿元融资，天使系列轮次累计近10亿元；ai赛道中，万象智维omnimind近半年来连续完成三轮融资，累计近亿元，云智软通则连续完成数亿元a+及a++轮融资。 finance.sina.cn">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">投融资</span><span class="region">中国</span><span class="srcmeta">finance.sina.cn · 2026-12-06</span></div>
+      <h3>硬科技融资周报：影微创新半年融资超20亿元，AI赛道节奏加快</h3>
+      <p class="orig">原标题：无锡杀出硬科技融资黑马丨投融周报_手机新浪网</p>
+      <p class="summary">投融周报显示，江苏无锡端侧AI芯片公司影微创新半年累计融资超过20亿元，单轮融资超过10亿元，其C轮由诚通深改领投。奇算光启近期完成新一轮超过5亿元融资，天使系列轮次累计近10亿元；AI赛道中，万象智维OmniMind近半年来连续完成三轮融资，累计近亿元，云智软通则连续完成数亿元A+及A++轮融资。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://finance.sina.cn/tech/2026-12-06/detail-inkcemru7360949.d.html?vt=4" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-funding" data-id="291" data-cat="funding" data-region="global" data-fetched="1796558204176" data-text="ai智能体安全受关注：eon融资2.5亿美元，估值达70亿美元 以色列云备份初创公司eon完成2.5亿美元e轮融资，估值达70亿美元，高于一年前的40亿美元，计划为企业提供面向失控ai智能体的回滚工具和合成测试环境。公司称其10月基准测试发现，智能体在40%的测试运行中违反了安全或业务规则；与此同时，ai内容检测公司pangram labs完成由andreessen horowitz领投的5000万美元a轮融资。 brief.stonearch.ai">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">投融资</span><span class="region">全球</span><span class="srcmeta">brief.stonearch.ai · 2 小时前</span></div>
+      <h3>AI智能体安全受关注：Eon融资2.5亿美元，估值达70亿美元</h3>
+      <p class="orig">原标题：Startups AI Briefing — Stone Arch Collective</p>
+      <p class="summary">以色列云备份初创公司Eon完成2.5亿美元E轮融资，估值达70亿美元，高于一年前的40亿美元，计划为企业提供面向失控AI智能体的回滚工具和合成测试环境。公司称其10月基准测试发现，智能体在40%的测试运行中违反了安全或业务规则；与此同时，AI内容检测公司Pangram Labs完成由Andreessen Horowitz领投的5000万美元A轮融资。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://brief.stonearch.ai/entrepreneurship-startups" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-policy" data-id="290" data-cat="policy" data-region="global" data-fetched="1796558204176" data-text="ai监管日报：anthropic呼吁立法放缓前沿ai，nvidia加强出口管制合规 12月1日日报称，欧盟委员会收到工业ai蓝图，anthropic首席执行官amodei呼吁通过法律放缓前沿ai发展，anthropic同时推迟了其下一款ai模型。安全与地缘方面，reflection ai发布beam安全基准，nvidia则在jensen huang赴国会前扩大了出口管制与国家安全合规项目。 pharma.intelligence-synthesis.com">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">政策法规</span><span class="region">全球</span><span class="srcmeta">pharma.intelligence-synthesis.com · 2026-12-01</span></div>
+      <h3>AI监管日报：Anthropic呼吁立法放缓前沿AI，Nvidia加强出口管制合规</h3>
+      <p class="orig">原标题：AI Regulation, Safety &amp; Geopolitics — 2026-12-01 Daily News</p>
+      <p class="summary">12月1日日报称，欧盟委员会收到工业AI蓝图，Anthropic首席执行官Amodei呼吁通过法律放缓前沿AI发展，Anthropic同时推迟了其下一款AI模型。安全与地缘方面，Reflection AI发布Beam安全基准，Nvidia则在Jensen Huang赴国会前扩大了出口管制与国家安全合规项目。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://pharma.intelligence-synthesis.com/en/ai-governance/news/2026-12-01-morning.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-apps" data-id="289" data-cat="apps" data-region="global" data-fetched="1796558204176" data-text="aws re:invent 2026：智能体正成为云的新客户 文章提出，云计算的客户正从开发者扩展到ai智能体，并以此解读aws re:invent 2026的发布布局。文中将aws本周数十项涉及芯片、模型、数据、安全和生产力工具的发布归纳为三类：构建与运行智能体的工具、让智能体可信的控制机制，以及支持智能体购买和支付的基础设施。 www.linkedin.com">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">AI 应用</span><span class="region">全球</span><span class="badge">重要</span><span class="srcmeta">www.linkedin.com · 1 天前</span></div>
+      <h3>AWS re:Invent 2026：智能体正成为云的新客户</h3>
+      <p class="orig">原标题：Agents Are AWS&#x27;s New Customers: re:Invent 2026 in Plain Language</p>
+      <p class="summary">文章提出，云计算的客户正从开发者扩展到AI智能体，并以此解读AWS re:Invent 2026的发布布局。文中将AWS本周数十项涉及芯片、模型、数据、安全和生产力工具的发布归纳为三类：构建与运行智能体的工具、让智能体可信的控制机制，以及支持智能体购买和支付的基础设施。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://www.linkedin.com/pulse/agents-awss-new-customers-reinvent-2026-plain-language-salonen-vyzqc" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-apps" data-id="288" data-cat="apps" data-region="global" data-fetched="1796558204176" data-text="ai日报：qwen 4、ash等端侧模型与comfy agent发布 12月5日ai日报列出端侧智能模型qwen 4和面向边缘设备的physical ai模型ash，分别标注为12月3日和12月4日的hugging face相关条目。产品方面，comfy agent于12月4日登陆comfyui desktop，aws则推出用于以自然语言查询监测组织内quick与kiro使用情况的数据集。 ai.flowo.design">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">AI 应用</span><span class="region">全球</span><span class="srcmeta">ai.flowo.design · 2026-12-05</span></div>
+      <h3>AI日报：Qwen 4、Ash等端侧模型与Comfy Agent发布</h3>
+      <p class="orig">原标题：AI Daily: Chip Expansion, On-device Models and Agent Trends</p>
+      <p class="summary">12月5日AI日报列出端侧智能模型Qwen 4和面向边缘设备的Physical AI模型Ash，分别标注为12月3日和12月4日的Hugging Face相关条目。产品方面，Comfy Agent于12月4日登陆ComfyUI Desktop，AWS则推出用于以自然语言查询监测组织内Quick与Kiro使用情况的数据集。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://ai.flowo.design/en/hot/daily/2026-12-05/" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-policy" data-id="287" data-cat="policy" data-region="global" data-fetched="1796558204176" data-text="ai周报：openai与anthropic呼吁放缓前沿ai发展 本期周报汇总了11月30日至12月5日的ai动态，涉及前沿模型的智能体能力、大额融资和面向开发者与企业的产品发布。11月30日的条目称，openai呼应anthropic放缓ai发展速度的呼吁，anthropic则推迟其下一款ai模型，首席执行官dario amodei呼吁通过立法放缓前沿ai系统发展。 medium.com">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">政策法规</span><span class="region">全球</span><span class="srcmeta">medium.com · 1 天前</span></div>
+      <h3>AI周报：OpenAI与Anthropic呼吁放缓前沿AI发展</h3>
+      <p class="orig">原标题：TechLatest AI &amp; Tech Weekly #45</p>
+      <p class="summary">本期周报汇总了11月30日至12月5日的AI动态，涉及前沿模型的智能体能力、大额融资和面向开发者与企业的产品发布。11月30日的条目称，OpenAI呼应Anthropic放缓AI发展速度的呼吁，Anthropic则推迟其下一款AI模型，首席执行官Dario Amodei呼吁通过立法放缓前沿AI系统发展。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://medium.com/@techlatest.net/techlatest-ai-tech-weekly-45-a8d89bd7a9ab" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-robots" data-id="286" data-cat="robots" data-region="china" data-fetched="1796558204176" data-text="中国新兴支柱产业周报：ubtech walker s3等具身智能产品亮相 周报提到，12月2日九部门发布ai赋能城市治理相关行动意见，提出到2030年形成一批标志性项目和自主可控的城市治理智能体。具身智能方面，ubtech于11月29日发布工业人形机器人walker s3，其身高1.74米、重59.3公斤，具备51个自由度和2070 tops机载算力。12月2日，小米机器人还发布了用于多视角场景生成与编辑的xiaomi-robotics-u1，以扩充机器人训练数据。 www.linkedin.com">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">机器人</span><span class="region">中国</span><span class="badge">重要</span><span class="srcmeta">www.linkedin.com · 1 天前</span></div>
+      <h3>中国新兴支柱产业周报：UBTECH Walker S3等具身智能产品亮相</h3>
+      <p class="orig">原标题：China Emerging Pillar Industries Weekly (Nov 30 – Dec 4, 2026)</p>
+      <p class="summary">周报提到，12月2日九部门发布AI赋能城市治理相关行动意见，提出到2030年形成一批标志性项目和自主可控的城市治理智能体。具身智能方面，UBTECH于11月29日发布工业人形机器人Walker S3，其身高1.74米、重59.3公斤，具备51个自由度和2070 TOPS机载算力。12月2日，小米机器人还发布了用于多视角场景生成与编辑的Xiaomi-Robotics-U1，以扩充机器人训练数据。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://www.linkedin.com/pulse/china-emerging-pillar-industries-weekly-nov-30-dec-4-2026-zheng-2ixfc" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-models" data-id="285" data-cat="models" data-region="china" data-fetched="1796558204176" data-text="2027年中国开源权重模型盘点：kimi k3.1 pro等居前 文章将moonshot ai的kimi k3.1 pro、deepseek v4.1 flash和z.ai的glm-5.3列为表现突出的中国开源权重模型。文中称，kimi k3.1 pro在artificial analysis指数上是各来源开源模型中得分最高者，deepseek v4.1 flash在mit许可模型中性价比最佳，glm-5.3则在智能体编程的开源模型中领先。该盘点共介绍十款值得测试的模型及其许可条款。 reverbico.com">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">大模型</span><span class="region">中国</span><span class="srcmeta">reverbico.com · 1 天前</span></div>
+      <h3>2027年中国开源权重模型盘点：Kimi K3.1 Pro等居前</h3>
+      <p class="orig">原标题：Best Chinese Open-Weight AI Models In 2027</p>
+      <p class="summary">文章将Moonshot AI的Kimi K3.1 Pro、DeepSeek V4.1 Flash和Z.ai的GLM-5.3列为表现突出的中国开源权重模型。文中称，Kimi K3.1 Pro在Artificial Analysis指数上是各来源开源模型中得分最高者，DeepSeek V4.1 Flash在MIT许可模型中性价比最佳，GLM-5.3则在智能体编程的开源模型中领先。该盘点共介绍十款值得测试的模型及其许可条款。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://reverbico.com/blog/best-chinese-open-weight-ai-models/" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-models" data-id="284" data-cat="models" data-region="china" data-fetched="1796558204176" data-text="中国开源大模型在hugging face走红，qwen、kimi、deepseek领衔 hugging face《2026秋季开源现状报告》指出，qwen、kimi和deepseek是该平台最受开发者欢迎的开源模型主力。报告提到，8月发布的qwen3.8-27b首月获得超过1.3万个点赞，qwen家族衍生模型已超过18万个，超过第二名google的两倍。在openrouter统计的头部模型智能体请求中，开源模型约占三分之一，deepseek与glm的最新flash版本合计超过五分之一。 www.163.com">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">大模型</span><span class="region">中国</span><span class="badge">重要</span><span class="srcmeta">www.163.com · 1 天前</span></div>
+      <h3>中国开源大模型在Hugging Face走红，Qwen、Kimi、DeepSeek领衔</h3>
+      <p class="orig">原标题：DeepSeek、Qwen、Kimi 刷屏！中国开源大模型霸榜全球最大 AI 开源社区</p>
+      <p class="summary">Hugging Face《2026秋季开源现状报告》指出，Qwen、Kimi和DeepSeek是该平台最受开发者欢迎的开源模型主力。报告提到，8月发布的Qwen3.8-27B首月获得超过1.3万个点赞，Qwen家族衍生模型已超过18万个，超过第二名Google的两倍。在OpenRouter统计的头部模型智能体请求中，开源模型约占三分之一，DeepSeek与GLM的最新Flash版本合计超过五分之一。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://www.163.com/dy/article/LDCVQMCH0511CSAO.html" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
+  <article class="card cat-models" data-id="283" data-cat="models" data-region="global" data-fetched="1796558204176" data-text="2026年ai模型发布时间线：八家厂商共推出49款模型 文章梳理了八家ai厂商在2026年的模型发布情况，共统计到49次发布，平均约每六天推出一款，其中anthropic以12款居首。9月是发布最密集的月份，共10款，包括9月3日的gpt-6 astra和9月22日的claude opus 5.5；截至11月19日，最新发布包括google的gemini 4 neon等，49款中有11款开放权重。 ghosttogether.net">
+    <div class="card-body">
+      <div class="card-top"><span class="tag">大模型</span><span class="region">全球</span><span class="srcmeta">ghosttogether.net · 16 天前</span></div>
+      <h3>2026年AI模型发布时间线：八家厂商共推出49款模型</h3>
+      <p class="orig">原标题：Which AI Models Came Out in 2026? The Release Timeline, Month by Month</p>
+      <p class="summary">文章梳理了八家AI厂商在2026年的模型发布情况，共统计到49次发布，平均约每六天推出一款，其中Anthropic以12款居首。9月是发布最密集的月份，共10款，包括9月3日的GPT-6 Astra和9月22日的Claude Opus 5.5；截至11月19日，最新发布包括Google的Gemini 4 Neon等，49款中有11款开放权重。</p>
+    </div>
+    <div class="actions">
+      <a class="orig-link" href="https://ghosttogether.net/ai-news/ai-model-releases-2026/" target="_blank" rel="noopener">原文链接 ↗</a>
+    </div>
+  </article>
   <article class="card cat-funding" data-id="282" data-cat="funding" data-region="global" data-fetched="1796515241371" data-text="ai公司cognition与baseten完成数十亿美元融资 cognition据报融资逾30亿美元，估值达780亿美元，资金将用于扩展其ai软件工程智能体。ai模型部署公司baseten则在最新一轮融资中获得30亿美元，据报获得英伟达支持。 inforcapital.com">
     <div class="card-body">
       <div class="card-top"><span class="tag">投融资</span><span class="region">全球</span><span class="srcmeta">inforcapital.com · 23 小时前</span></div>
@@ -3307,6 +3484,53 @@
   [].forEach.call(document.querySelectorAll('#rangeChips .chip'),function(b){ b.addEventListener('click',function(){ setPressed('#rangeChips',b); days=parseInt(b.getAttribute('data-days'),10); apply(); });});
   var t; q.addEventListener('input',function(){ clearTimeout(t); t=setTimeout(apply,250); });
   apply();
+  // Give every card its own question box: type a question, copy it, paste it in the main chat to ask.
+  cards.forEach(function(card){
+    var titleEl=card.querySelector('h3');
+    var title=titleEl?titleEl.textContent.trim():'';
+    var sumEl=card.querySelector('.summary');
+    var summary=sumEl?sumEl.textContent.trim():'';
+    var linkEl=card.querySelector('.orig-link');
+    var link=linkEl?linkEl.getAttribute('href'):'';
+    var uid='ask-'+card.getAttribute('data-id');
+    var box=document.createElement('div');
+    box.className='askbox';
+    var lab=document.createElement('label');
+    lab.setAttribute('for',uid);
+    lab.textContent='对这条有问题？写在这里问我';
+    var row=document.createElement('div');
+    row.className='askrow';
+    var ta=document.createElement('textarea');
+    ta.id=uid; ta.className='ask-input'; ta.rows=2;
+    ta.placeholder='比如：这条跟我有什么关系？用大白话讲讲';
+    ta.setAttribute('aria-label','对这条资讯提问：'+title);
+    var btnAsk=document.createElement('button');
+    btnAsk.type='button'; btnAsk.className='ask-btn'; btnAsk.textContent='复制问题';
+    var hint=document.createElement('p');
+    hint.className='askhint';
+    hint.textContent='点「复制问题」后，回主对话粘贴发送，我在那边答你。';
+    var done=document.createElement('p');
+    done.className='askdone'; done.setAttribute('role','status');
+    row.appendChild(ta); row.appendChild(btnAsk);
+    box.appendChild(lab); box.appendChild(row); box.appendChild(hint); box.appendChild(done);
+    card.appendChild(box);
+    btnAsk.addEventListener('click',function(){
+      var qq=ta.value.trim();
+      if(!qq){ done.textContent='先在框里写下你的问题，再点复制。'; ta.focus(); return; }
+      var text='关于这条资讯，我想问：\n标题：'+title+(summary?'\n摘要：'+summary:'')+(link?'\n原文：'+link:'')+'\n我的问题：'+qq;
+      function ok(){ done.textContent='已复制好了，回主对话粘贴发送就行。'; }
+      function fallback(){
+        var keep=ta.value; ta.value=text; ta.select();
+        var copied=false;
+        try{ copied=document.execCommand('copy'); }catch(e){ copied=false; }
+        ta.value=keep;
+        if(copied){ ok(); } else { done.textContent='自动复制没成功，请长按框里的文字手动复制。'; }
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(ok,fallback);
+      }else{ fallback(); }
+    });
+  });
   var btn=document.getElementById('themeBtn');
   btn.addEventListener('click',function(){
     var night=document.body.classList.toggle('night');
