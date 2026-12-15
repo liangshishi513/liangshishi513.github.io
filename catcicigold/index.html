@@ -1291,15 +1291,18 @@ document.getElementById("publicAskForm").addEventListener("submit", function(ev)
   var form = ev.target, btn = form.querySelector('button[type="submit"]'), st = document.getElementById("publicAskStatus");
   var q = form.querySelector('textarea[name="问题"]').value.trim();
   if (!q) { st.textContent = "先写问题再提交。"; return; }
-  btn.disabled = true; st.textContent = "提交中…";
+  btn.disabled = true; st.textContent = "提交中，最多等20秒…";
+  var ctrl = ("AbortController" in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 20000) : null;
   fetch("https://formsubmit.co/ajax/starrecici@gmail.com", {
-    method: "POST",
+    method: "POST", signal: ctrl ? ctrl.signal : undefined,
     headers: { "Content-Type": "application/json", "Accept": "application/json" },
     body: JSON.stringify({
       "昵称": form.querySelector('input[name="昵称"]').value.trim() || "匿名访客",
       "问题": q,
       "_subject": "catcicigold 公开站新提问",
       "_template": "table",
+      "_captcha": "false",
       "_honey": form.querySelector('input[name="_honey"]').value
     })
   }).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(d){ return { ok: r.ok, d: d }; }); })
@@ -1310,8 +1313,8 @@ document.getElementById("publicAskForm").addEventListener("submit", function(ev)
     } else {
       st.textContent = "提交没成功，稍后再试。";
     }
-  }).catch(function(){ st.textContent = "提交没成功，检查网络后稍后再试。"; })
-  .finally(function(){ btn.disabled = false; });
+  }).catch(function(){ st.innerHTML = '提交没成功（服务无响应）。<a href="mailto:starrecici@gmail.com?subject=catcicigold公开站提问&body=' + encodeURIComponent(q) + '">点这里用邮件发</a>'; })
+  .finally(function(){ if (timer) clearTimeout(timer); btn.disabled = false; });
 });
 </script>
 </body>
