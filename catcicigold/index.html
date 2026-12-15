@@ -157,7 +157,7 @@ footer{color:var(--dim);font-size:12.5px;padding:26px 0 6px;border-top:1px solid
     <p class="ask-head">对黄金 / 精铜 / 原油有问题？写下来发给我</p>
     <input type="text" name="昵称" maxlength="40" placeholder="昵称（可选）" autocomplete="nickname" />
     <textarea name="问题" rows="3" maxlength="1000" required placeholder="把问题写在这里…"></textarea>
-    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
     <div class="ask-row"><button type="submit">提交问题</button><span class="ask-status" id="publicAskStatus" aria-live="polite"></span></div>
     <p class="ask-note">提交后我会收到，答复更新到本页。不用注册，不用留联系方式。</p>
   </form>
@@ -1291,27 +1291,25 @@ document.getElementById("publicAskForm").addEventListener("submit", function(ev)
   var form = ev.target, btn = form.querySelector('button[type="submit"]'), st = document.getElementById("publicAskStatus");
   var q = form.querySelector('textarea[name="问题"]').value.trim();
   if (!q) { st.textContent = "先写问题再提交。"; return; }
-  btn.disabled = true; st.textContent = "提交中，最多等20秒…";
+  btn.disabled = true; st.textContent = "提交中…";
   var ctrl = ("AbortController" in window) ? new AbortController() : null;
   var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 20000) : null;
-  fetch("https://formsubmit.co/ajax/starrecici@gmail.com", {
+  fetch("https://sendm8.com/f/starrecici@gmail.com", {
     method: "POST", signal: ctrl ? ctrl.signal : undefined,
     headers: { "Content-Type": "application/json", "Accept": "application/json" },
     body: JSON.stringify({
       "昵称": form.querySelector('input[name="昵称"]').value.trim() || "匿名访客",
       "问题": q,
       "_subject": "catcicigold 公开站新提问",
-      "_template": "table",
-      "_captcha": "false",
-      "_honey": form.querySelector('input[name="_honey"]').value
+      "_gotcha": (form.querySelector('input[name="_gotcha"]') || {}).value || ""
     })
   }).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(d){ return { ok: r.ok, d: d }; }); })
   .then(function(res){
-    if (res.ok && (res.d.success === true || res.d.success === "true")) {
+    if (res.ok && res.d.ok === true) {
       st.textContent = "已收到，会尽快答复。";
       form.reset();
     } else {
-      st.textContent = "提交没成功，稍后再试。";
+      st.innerHTML = '提交没成功。稍后再试，或<a href="mailto:starrecici@gmail.com?subject=catcicigold公开站提问&body=' + encodeURIComponent(q) + '">点这里用邮件发</a>';
     }
   }).catch(function(){ st.innerHTML = '提交没成功（服务无响应）。<a href="mailto:starrecici@gmail.com?subject=catcicigold公开站提问&body=' + encodeURIComponent(q) + '">点这里用邮件发</a>'; })
   .finally(function(){ if (timer) clearTimeout(timer); btn.disabled = false; });
