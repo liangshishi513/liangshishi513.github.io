@@ -99,15 +99,15 @@ footer{color:var(--dim);font-size:12.5px;padding:26px 0 6px;border-top:1px solid
 <body>
 <div class="wrap">
 <header>
-  <h1>catcicigold <span>公开版 · 2026年12月21日早间版 · 美黄金 / COMEX 精铜 / 纽约 WTI 原油</span></h1>
+  <h1>catcicigold <span>公开版 · 2026年12月21日晚间版 · 美黄金 / COMEX 精铜 / 纽约 WTI 原油</span></h1>
   <p class="lede">三个期货品种的行情高低点、能影响行情的消息面（带影响分析和重要程度）、每日研判、本周总结与下周数据日历。莫兰迪分色：黄金燕麦、精铜灰绿、原油灰蓝。无 K 线图。</p>
   <div class="stats">
-    <div class="stat"><b>上一交易日（12月20日）收盘</b><small>数据更新于 12/21 07:55（北京时间）· 每天 08:00 / 20:00 自动更新 · 价格卡为上一交易日（12月20日）收盘与本周区间 / 本月区间高低点</small></div>
-    <div class="stat"><b>下周关键数据</b><small>12月23日美国11月核心PCE · 美国GDP终值 · 12月23日EIA原油库存</small></div>
-    <div class="stat"><b>60 条</b><small>一周影响资讯（重大 16 / 重要 36 / 一般 8，带分析）· 12/18 07:58–12/21 07:58 收集</small></div>
-    <div class="stat"><b>2026年12月21日早间版</b><small>本期公开快照（北京时间）· 数据更新于 12/21 07:55（简报 08:09）· 12/21 早间简报 + 12/20 晚间简报 · 个人版 08:00 刷新后同步</small></div>
+    <div class="stat"><b>今日（12月21日，截至19:57参考）</b><small>数据更新于 12/21 19:57（北京时间，简报 20:06）· 每天 08:00 / 20:00 自动更新 · 价格卡为今日盘中截至19:57参考数据（非收盘结算）与本周区间 / 本月区间高低点</small></div>
+    <div class="stat"><b>下周关键数据</b><small>下周美国PCE及核心PCE · 下周三EIA原油库存 · 下周中国铜库存与现货升水</small></div>
+    <div class="stat"><b>60 条</b><small>一周影响资讯（重大 17 / 重要 33 / 一般 10，带分析）· 12/18 19:57–12/21 19:58 收集</small></div>
+    <div class="stat"><b>2026年12月21日晚间版</b><small>本期公开快照（北京时间）· 数据更新于 12/21 19:57（简报 20:06）· 12/21 晚间简报 + 12/21 早间简报 · 个人版 20:00 刷新后同步</small></div>
   </div>
-  <p class="note">公开版与个人版内容口径一致，差别只在更新方式：个人版每天 08:00 / 20:00 自动更新，公开版是定期发布的静态快照，在任何浏览器打开就能看；下方「准实时参考价」在浏览器能连通行情源时会尝试每 5 秒刷新，连不通时显示 12月20日收盘价初始价并注明时间。</p>
+  <p class="note">公开版与个人版内容口径一致，差别只在更新方式：个人版每天 08:00 / 20:00 自动更新，公开版是定期发布的静态快照，在任何浏览器打开就能看；下方「准实时参考价」在浏览器能连通行情源时会尝试每 5 秒刷新，连不通时显示 12月21日19:57参考价初始价并注明时间。</p>
   <div class="chips" role="group" aria-label="显示模式">
     <span class="note">显示：</span>
     <button class="btn" data-theme="">跟随系统</button>
@@ -116,23 +116,23 @@ footer{color:var(--dim);font-size:12.5px;padding:26px 0 6px;border-top:1px solid
     <button class="btn" data-theme="eye">护眼</button>
   </div>
 </header>
-<h2 class="sec" style="margin-top:22px">准实时参考价（免费行情） <span id="liveStamp">初始价为 12月20日收盘价（首次轮询前显示）· 数据更新于 12/21 07:55（北京时间）· 每 5 秒尝试刷新</span></h2>
+<h2 class="sec" style="margin-top:22px">准实时参考价（免费行情） <span id="liveStamp">初始价为 12月21日19:57参考价（首次轮询前显示）· 数据更新于 12/21 19:57（北京时间）· 每 5 秒尝试刷新</span></h2>
 <p class="note" style="margin:2px 0 0">免费行情源（腾讯财经外盘期货报价，代码 hf_GC / hf_HG / hf_CL；精铜报价单位为美分/磅，页面已换算为美元/磅），属免费公开参考价（准实时），可能延迟约 10–15 分钟；盘中参考价来自腾讯财经免费行情，不是 WeTrade 或任何其他经纪商 MT5 里的价格，实际交易报价以经纪商为准。</p>
 <div class="live-grid" id="liveGrid"></div>
-<p class="note" style="margin:8px 0 0">口径说明：上方准实时条初始显示 12月20日收盘价，涨跌幅对再上一交易日结算价计算，刷新后以腾讯准实时参考价更新；下方价格卡为上一交易日（12月20日）收盘及本周区间 / 本月区间高低点。准实时参考价可能延迟约 10–15 分钟，不是 WeTrade MT5 价格。</p>
-<h2 class="sec">上一交易日（12月20日）收盘与本周区间 / 本月区间高低点 <span>数据更新于 12/21 07:55（北京时间）· 本周与本月（12 月）高低点见各卡</span></h2>
+<p class="note" style="margin:8px 0 0">口径说明：上方准实时条初始显示 12月21日19:57参考价，涨跌幅对上一交易日结算价计算，刷新后以腾讯准实时参考价更新；下方价格卡为今日（12月21日，截至19:57参考，非收盘结算）及本周区间 / 本月区间高低点。准实时参考价可能延迟约 10–15 分钟，不是 WeTrade MT5 价格。</p>
+<h2 class="sec">今日（12月21日，截至19:57参考）与本周区间 / 本月区间高低点 <span>数据更新于 12/21 19:57（北京时间）· 盘中参考、非收盘结算 · 本周与本月（12 月）高低点见各卡</span></h2>
 <div style="display:flex;flex-direction:column;gap:16px;margin-top:12px" id="priceCards"></div>
+<h2 class="sec">今晚晚间简报 <span>基本面 + 技术面结合 · 2026-12-21 晚间研判（20:06 生成）</span></h2>
+<div style="display:flex;flex-direction:column;gap:12px;margin-top:12px" id="briefingsEvening"></div>
 <h2 class="sec">今早早间简报 <span>基本面 + 技术面结合 · 2026-12-21 早间研判</span></h2>
 <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px" id="briefingsMorning"></div>
-<h2 class="sec">昨晚晚间简报 <span>基本面 + 技术面结合 · 2026-12-20 晚间研判</span></h2>
-<div style="display:flex;flex-direction:column;gap:12px;margin-top:12px" id="briefingsEvening"></div>
 <p class="note" style="margin:10px 0 0">免责声明：以上研判为信息整理，不是投资建议；关键位、支撑与阻力来自免费延迟参考价，不是 WeTrade MT5 价格，据此操作风险自担。</p>
 <h2 class="sec">本周总结与下周日历</h2>
 <section class="panel" style="margin-top:12px">
-  <p style="margin:0">美黄金本周下跌1.54%至3685.90，沃什提名触发美元重估令“货币贬值交易”受挫，叠加官方部门卖出与亚洲需求平淡，金价反弹屡屡熄火。精铜本周上涨1.83%至5.49，中国11月精炼铜进口创14个月新高，智利铜矿停产或延长、刚果铜钴企业出口受阻收紧供应预期，空头回补亦推动铜价走强。美原油本周大涨5.09%至81.13，EIA原油库存意外减少207万桶及霍尔木兹海峡等地缘风险支撑油价、布伦特回到90美元，但汽油累库、伊拉克开放油田和IEA对2027年供应过剩的判断限制中线上行空间。下周市场聚焦周三公布的美国11月核心PCE（预期同比上涨3.3%）与GDP终值，若通胀偏热推升强美元和高利率预期，黄金将首当其冲、铜油亦可能承压，数据降温则有望触发修复。</p>
+  <p style="margin:0">美黄金本周下跌0.52%，收于3658.70，美元徘徊于21个月高位附近、市场押注美联储1月再加息并静待美国PCE数据，令金价承压并面临3600关口考验，美元短暂走软与地缘避险仅提供有限支撑。精铜本周上涨2.31%，收于5.51，智利Los Bronces铜矿暂停运营及华东两地库存锐减、现货升水走高支撑铜价，但国内铜库存明显累积、铜精矿加工费连续七周回升及中国下游需求疲弱限制涨幅。美原油本周下跌0.31%，收于81.00，霍尔木兹及中东供应风险、布伦特原油站上90美元以及OPEC+据报延长220万桶/日减产至2027年3月支撑近端油价，但2027年供应过剩与供给扰动减弱的展望压制持续上涨空间。下周焦点在于美国核心通胀能否降温并改变美联储加息预期，同时需关注中国铜库存消化与需求改善，以及地缘风险和OPEC+减产消息能否得到确认。</p>
   <h3 style="margin:16px 0 0;font-size:15px">下周关键数据日历</h3>
-  <ul class="cal"><li><div><b>周三（12月23日）</b>　美国11月核心PCE物价指数公布，市场预期同比上涨3.3% <span class="ptag" style="background:var(--gold-bg);color:var(--gold-deep)">黄金</span> <span class="ptag" style="background:var(--copper-bg);color:var(--copper-deep)">精铜</span> <span class="ptag" style="background:var(--oil-bg);color:var(--oil-deep)">原油</span></div><span class="badge major">重大</span></li><li><div><b>下周（日期待公布）</b>　美国GDP终值公布 <span class="ptag" style="background:var(--gold-bg);color:var(--gold-deep)">黄金</span> <span class="ptag" style="background:var(--oil-bg);color:var(--oil-deep)">原油</span></div><span class="badge important">重要</span></li><li><div><b>周三（12月23日）</b>　EIA每周原油库存数据公布（按惯例） <span class="ptag" style="background:var(--oil-bg);color:var(--oil-deep)">原油</span></div><span class="badge important">重要</span></li><li><div><b>周五（12月25日）</b>　圣诞节假期，市场流动性可能偏低 <span class="ptag" style="background:var(--gold-bg);color:var(--gold-deep)">黄金</span> <span class="ptag" style="background:var(--copper-bg);color:var(--copper-deep)">精铜</span> <span class="ptag" style="background:var(--oil-bg);color:var(--oil-deep)">原油</span></div><span class="badge normal">一般</span></li></ul>
-  <p class="note" style="margin:10px 0 0">周小结与日历更新于 12/21 08:09（北京时间）；具体公布时刻以官方日历为准，日期待公布的项目不预设日期。</p>
+  <ul class="cal"><li><div><b>下周（日期待公布）</b>　美国PCE及核心PCE物价指数公布，评估通胀降温程度与美联储1月加息概率 <span class="ptag" style="background:var(--gold-bg);color:var(--gold-deep)">黄金</span> <span class="ptag" style="background:var(--copper-bg);color:var(--copper-deep)">精铜</span> <span class="ptag" style="background:var(--oil-bg);color:var(--oil-deep)">原油</span></div><span class="badge major">重大</span></li><li><div><b>下周三（惯例，节假日可能顺延）</b>　EIA原油库存周报公布，观察美国原油库存及供应变化 <span class="ptag" style="background:var(--oil-bg);color:var(--oil-deep)">原油</span></div><span class="badge important">重要</span></li><li><div><b>下周四（惯例，节假日可能顺延）</b>　美国初请失业金人数公布，反映就业市场变化并影响美联储政策预期 <span class="ptag" style="background:var(--gold-bg);color:var(--gold-deep)">黄金</span> <span class="ptag" style="background:var(--copper-bg);color:var(--copper-deep)">精铜</span></div><span class="badge normal">一般</span></li><li><div><b>下周（日期待公布）</b>　中国铜库存与现货升水数据更新，观察库存累积或去化及下游需求变化 <span class="ptag" style="background:var(--copper-bg);color:var(--copper-deep)">精铜</span></div><span class="badge important">重要</span></li></ul>
+  <p class="note" style="margin:10px 0 0">周小结与日历更新于 12/21 20:07（北京时间）；具体公布时刻以官方日历为准，日期待公布的项目不预设日期。</p>
   <div class="askbox">
     <p class="ask-head">有问题？问我（本周总结与下周日历）</p>
     <textarea class="ask-input" data-ask-key="week" rows="2" placeholder="比如：下周 EIA 库存对原油影响最大吗？把问题写在这里…"></textarea>
@@ -140,7 +140,7 @@ footer{color:var(--dim);font-size:12.5px;padding:26px 0 6px;border-top:1px solid
     <p class="ask-note">想直接提问，用页尾「提问」框提交，我收到后答复更新到本页。</p>
   </div>
 </section>
-<h2 class="sec">一周影响资讯 <span>只收能影响这三个品种的消息 · 12/18 07:58–12/21 07:58 收集 · 每条带来源、影响分析与重要程度，有原文链接的附链接</span></h2>
+<h2 class="sec">一周影响资讯 <span>只收能影响这三个品种的消息 · 12/18 19:57–12/21 19:58 收集 · 每条带来源、影响分析与重要程度，有原文链接的附链接</span></h2>
 <div class="chips" role="group" aria-label="按品种筛选资讯">
   <button class="btn on" data-filter="all">全部</button>
   <button class="btn" data-filter="gold">黄金</button>
@@ -164,7 +164,7 @@ footer{color:var(--dim);font-size:12.5px;padding:26px 0 6px;border-top:1px solid
 </section>
 <footer>
 行情来源：历史高低点来自 Yahoo 日线数据，盘中参考价为免费公开参考价，来自腾讯财经免费行情（可能延迟约 10–15 分钟），不是 WeTrade 或任何其他经纪商 MT5 里的价格。结算价口径以 CME 为准，不同数据源盘中高低点可能略有出入，文中已注明。本页价格均为公开参考价，实际交易报价以经纪商为准。<br />
-以上内容为信息整理，不是投资建议，据此操作风险自担。公开版为静态快照（本期 2026年12月21日早间版，数据更新于 12/21 07:55），价格卡为上一交易日 12月20日收盘与本周区间 / 本月区间高低点，研判点位来自免费延迟参考价、不是 WeTrade MT5 价格，数据时点见各卡片标注；个人版每天 08:00 / 20:00 自动更新。
+以上内容为信息整理，不是投资建议，据此操作风险自担。公开版为静态快照（本期 2026年12月21日晚间版，数据更新于 12/21 19:57），价格卡为今日12月21日截至19:57参考（非收盘结算）与本周区间 / 本月区间高低点，研判点位来自免费延迟参考价、不是 WeTrade MT5 价格，数据时点见各卡片标注；个人版每天 08:00 / 20:00 自动更新。
 </footer>
 </div>
 <script>
@@ -183,12 +183,12 @@ var LIVE = [
     "scale": 1,
     "label": "美黄金 · COMEX 期货",
     "unit": "美元/盎司",
-    "price": 3685.8999,
-    "prevClose": 3677.8999,
-    "dayHigh": 3687.8999,
-    "dayLow": 3674.2,
-    "prevHigh": 3687.8999,
-    "prevLow": 3674.2
+    "price": 3658.7,
+    "prevClose": 3677.9,
+    "dayHigh": 3708.0,
+    "dayLow": 3657.5,
+    "prevHigh": 3708.0,
+    "prevLow": 3657.5
   },
   {
     "product": "copper",
@@ -196,11 +196,11 @@ var LIVE = [
     "scale": 0.01,
     "label": "精铜 · COMEX 期货",
     "unit": "美元/磅",
-    "price": 5.4875,
+    "price": 5.5075,
     "prevClose": 5.383,
-    "dayHigh": 5.496,
+    "dayHigh": 5.546,
     "dayLow": 5.462,
-    "prevHigh": 5.496,
+    "prevHigh": 5.546,
     "prevLow": 5.462
   },
   {
@@ -209,12 +209,12 @@ var LIVE = [
     "scale": 1,
     "label": "WTI 原油 · NYMEX 期货（1 月主力）",
     "unit": "美元/桶",
-    "price": 81.13,
+    "price": 81.0,
     "prevClose": 81.25,
-    "dayHigh": 81.26,
-    "dayLow": 80.91,
-    "prevHigh": 81.26,
-    "prevLow": 80.91
+    "dayHigh": 81.47,
+    "dayLow": 80.19,
+    "prevHigh": 81.47,
+    "prevLow": 80.19
   }
 ];
 var ASKVAL = {};
@@ -259,15 +259,15 @@ function renderLive(){
     var m = META[it.product];
     var chg = it.prevClose ? (it.price/it.prevClose - 1) * 100 : null;
     var alert = "";
-    if (it.prevHigh != null && it.price > it.prevHigh) alert = "价格已突破上一交易日（12/20）最高 " + fmt(it.prevHigh, m.digits);
-    else if (it.prevLow != null && it.price < it.prevLow) alert = "价格已跌破上一交易日（12/20）最低 " + fmt(it.prevLow, m.digits);
+    if (it.prevHigh != null && it.price > it.prevHigh) alert = "价格已突破 12/21 截至19:57最高 " + fmt(it.prevHigh, m.digits);
+    else if (it.prevLow != null && it.price < it.prevLow) alert = "价格已跌破 12/21 截至19:57最低 " + fmt(it.prevLow, m.digits);
     html += '<div class="card" style="background:' + m.bg + '">'
       + '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap">'
       + '<b class="font-display" style="color:' + m.deep + ';font-size:16px">' + m.short + ' <span style="font-size:11px;font-weight:400;color:var(--dim)">' + it.label + ' · ' + it.unit + '</span></b>'
       + '<span><span class="font-display" style="font-size:24px;font-weight:700">' + fmt(it.price, m.digits) + '</span>'
       + ' <span class="' + pctCls(chg) + '" style="font-weight:600">' + fmtPct(chg) + '</span></span></div>'
-      + '<div style="font-size:11px;color:var(--dim);margin-top:4px">高 ' + fmt(it.dayHigh, m.digits) + ' · 低 ' + fmt(it.dayLow, m.digits) + '（初始为 12/20 高低，刷新后为当日）'
-      + '　|　再上一交易日结算 ' + fmt(it.prevClose, m.digits) + '</div>'
+      + '<div style="font-size:11px;color:var(--dim);margin-top:4px">高 ' + fmt(it.dayHigh, m.digits) + ' · 低 ' + fmt(it.dayLow, m.digits) + '（初始为 12/21 截至19:57高低，刷新后为当日）'
+      + '　|　上一交易日结算 ' + fmt(it.prevClose, m.digits) + '</div>'
       + (alert ? '<div class="alertbar" role="alert">提醒：' + alert + '</div>' : '')
       + askBoxHtml("live-" + it.product, m.short + "准实时行情", "比如：这个价格现在能追吗？把问题写在这里…")
       + '</div>';
@@ -313,18 +313,18 @@ var PRICES = [
     "label": "美黄金",
     "contract": "COMEX 黄金期货主力合约",
     "unit": "美元/盎司",
-    "open": 3677.8999,
-    "high": 3687.8999,
-    "low": 3674.2,
-    "close": 3685.8999,
-    "chg": 0.22,
-    "weekHigh": 3770.5,
-    "weekLow": 3632.7,
-    "weekChg": -1.54,
+    "open": 3677.9,
+    "high": 3708,
+    "low": 3657.5,
+    "close": 3658.7,
+    "chg": -0.52,
+    "weekHigh": 3708,
+    "weekLow": 3657.5,
+    "weekChg": -0.52,
     "monthHigh": 3881.2,
     "monthLow": 3594.8,
-    "monthChg": 0.55,
-    "extra": "<p style=\"margin:0\"><b>XAUUSD 现货参考价：</b>约 <b>3,657.92</b> 美元/盎司（来源：<a href=\"https://news.qq.com/rain/a/20261220A0CCYJ00\" target=\"_blank\" rel=\"noopener noreferrer\">news.qq.com</a>）。此为参考价，不是 WeTrade MT5 原生报价，实际交易报价以经纪商为准。</p>"
+    "monthChg": -0.19,
+    "extra": "<p style=\"margin:0\"><b>XAUUSD 现货参考价：</b>约 <b>3,656.27</b> 美元/盎司（来源：<a href=\"https://feng.ifeng.com/c/8z2M6Uu7j86\" target=\"_blank\" rel=\"noopener noreferrer\">feng.ifeng.com</a>）。此为参考价，不是 WeTrade MT5 原生报价，实际交易报价以经纪商为准。</p>"
   },
   {
     "product": "copper",
@@ -332,16 +332,16 @@ var PRICES = [
     "contract": "COMEX 精铜期货",
     "unit": "美元/磅",
     "open": 5.4645,
-    "high": 5.496,
+    "high": 5.546,
     "low": 5.462,
-    "close": 5.4875,
-    "chg": 1.94,
-    "weekHigh": 5.496,
-    "weekLow": 5.191,
-    "weekChg": 1.83,
+    "close": 5.5075,
+    "chg": 2.31,
+    "weekHigh": 5.546,
+    "weekLow": 5.462,
+    "weekChg": 2.31,
     "monthHigh": 5.6375,
     "monthLow": 5.191,
-    "monthChg": 0.47,
+    "monthChg": 0.83,
     "extra": null
   },
   {
@@ -350,16 +350,16 @@ var PRICES = [
     "contract": "纽约 WTI 原油期货主力合约",
     "unit": "美元/桶",
     "open": 81.26,
-    "high": 81.26,
-    "low": 80.91,
-    "close": 81.13,
-    "chg": -0.15,
-    "weekHigh": 82.15,
-    "weekLow": 75.57,
-    "weekChg": 5.09,
+    "high": 81.47,
+    "low": 80.19,
+    "close": 81,
+    "chg": -0.31,
+    "weekHigh": 81.47,
+    "weekLow": 80.19,
+    "weekChg": -0.31,
     "monthHigh": 88.09,
     "monthLow": 75.57,
-    "monthChg": -1.54,
+    "monthChg": -1.7,
     "extra": null
   }
 ];
@@ -368,7 +368,7 @@ var pcHtml = "";
 PRICES.forEach(function(p){
   var m = META[p.product], d = m.digits;
   var cells = p.open != null
-    ? [["开盘",p.open],["最高",p.high],["最低",p.low],["收盘",p.close]]
+    ? [["开盘",p.open],["最高",p.high],["最低",p.low],["参考",p.close]]
     : [["最高",p.high],["最低",p.low],["结算",p.close],["日涨跌",null]];
   var cellHtml = "";
   cells.forEach(function(c){
@@ -378,12 +378,12 @@ PRICES.forEach(function(p){
     + '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap"><div>'
     + '<h3 class="font-display" style="margin:0;font-size:20px;color:' + m.deep + '">' + p.label + '</h3>'
     + '<p style="margin:2px 0 0;font-size:12px;color:var(--dim)">' + p.contract + ' · ' + p.unit + '</p></div>'
-    + '<div style="text-align:right"><p style="margin:0;font-size:11px;color:var(--dim)">上一交易日（12月20日）收盘</p>'
+    + '<div style="text-align:right"><p style="margin:0;font-size:11px;color:var(--dim)">今日（12月21日，截至19:57参考）</p>'
     + '<p class="font-display" style="margin:0;font-size:30px;font-weight:700;line-height:1.2">' + fmt(p.close, d) + '</p>'
     + '<p style="margin:0;font-weight:600" class="' + pctCls(p.chg) + '">' + fmtPct(p.chg) + '</p></div></div>'
     + '<div class="ohlc">' + cellHtml + '</div>'
     + '<div class="rangebar" aria-hidden="true"><div class="track"><div class="mark" style="left:calc(' + rangePos(p.weekLow, p.weekHigh, p.close) + '% - 1.5px);background:' + m.accent + '"></div></div>'
-    + '<div class="labs"><span>周低 ' + fmt(p.weekLow, d) + '</span><span>收盘价在本周区间的位置</span><span>周高 ' + fmt(p.weekHigh, d) + '</span></div></div>'
+    + '<div class="labs"><span>周低 ' + fmt(p.weekLow, d) + '</span><span>参考价在本周区间的位置</span><span>周高 ' + fmt(p.weekHigh, d) + '</span></div></div>'
     + '<div class="hlgrid"><div><span class="lab">本周区间</span><br />高 <b>' + fmt(p.weekHigh, d) + '</b>　低 <b>' + fmt(p.weekLow, d) + '</b><br /><span class="' + pctCls(p.weekChg) + '" style="font-weight:600;font-size:13px">本周涨跌 ' + fmtPct(p.weekChg) + '</span></div>'
     + '<div><span class="lab">本月区间（12 月）</span><br />高 <b>' + fmt(p.monthHigh, d) + '</b>　低 <b>' + fmt(p.monthLow, d) + '</b><br /><span class="' + pctCls(p.monthChg) + '" style="font-weight:600;font-size:13px">本月涨跌 ' + fmtPct(p.monthChg) + '</span></div></div>'
     + (p.extra ? '<div style="margin-top:12px;border-radius:10px;padding:10px 12px;font-size:13.5px;background:color-mix(in srgb, var(--surface) 55%, transparent)">' + p.extra + '</div>' : '')
@@ -437,40 +437,40 @@ var BRIEFINGS_EVENING = [
     "product": "gold",
     "trend": "震荡偏空",
     "trendBg": "var(--gold-accent)",
-    "key": "3,680.90",
-    "support": "3,644.20 / 3,632.70",
-    "resistance": "3,731.80 / 3,770.50",
-    "analysis": "美黄金维持震荡偏空，12月18日收于3677.90美元，日跌1.52%、周跌1.76%，最新小时区间为3664.80—3677.30美元，尚未收复3680.90美元的日内累计高点。今夜以3680.90美元为多空分水岭，上方压力依次为3731.80美元和3770.50美元，下方支撑依次为3644.20美元和3632.70美元。欧盘与美盘累计小时数据为空缺，当前判断主要依据上一交易日收盘及北京时间12月19日05:00的小时高低点。",
-    "fundamental": "美联储12月再次加息后，美元走强与进一步收紧预期抬高无息资产的持有成本，官方部门卖出和亚洲需求平淡也使反弹更容易遭遇抛压。最大黄金ETF逆势买入显示长期配置需求仍在，可能限制深跌空间。若圣诞短周公布的美国核心PCE偏强，市场对美联储鹰派路径的定价可能再度压制金价。",
-    "technical": "3677.90美元的收盘位于本周3632.70—3770.50美元区间的下半部，也低于昨日高低点中点3688.00美元，短线动能仍偏弱；若重新站上3680.90美元并进一步突破3688.00美元，下行压力才可能阶段性缓解。下方先看3653.30美元的日内累计低点，跌破3644.20美元则会指向3632.70美元的本周低点。外部观点所引现货金价约3657美元及其3663.17美元VWAP与本站COMEX收盘口径不同，点位判断以本站3677.90美元收盘和3680.90美元高点为准。",
-    "risks": "圣诞短周流动性下降，PCE或地缘消息若明显偏离预期，金价可能快速穿越3644.20美元或3688.00美元。ETF与机构配置需求也可能使下跌在3632.70美元附近出现反复。",
-    "watch": "今夜至明晨重点观察3680.90美元能否被突破、3653.30美元和3644.20美元能否守住。圣诞短周还需跟踪美国11月核心PCE、三季度GDP、耐用品订单及美联储官员表态对美元和利率预期的影响。"
+    "key": "3,670.00",
+    "support": "3,657.50 / 3,600.00",
+    "resistance": "3,673.70 / 3,708.00",
+    "analysis": "欧盘累计高3673.70、低3657.50，美盘累计暂空缺；美黄金收3658.70、跌0.52%，贴近日内与本周低点，今夜判断为震荡偏空。若价格重新站上3670至3673.70一带，偏空动能将有所缓和；若3657.50失守，则下方先看3600整数关口及其下方的本月低3594.80。",
+    "fundamental": "市场押注美联储1月再加息、美元指数徘徊21个月高位附近，强美元与利率预期提高持有黄金的机会成本，构成主要压力。美元走软及中东避险情绪曾提供阶段性支撑，但资讯同时指出加息预期限制反弹空间，今夜消息面仍偏向压制金价。",
+    "technical": "价格位于本周3657.50至3708.00区间的低端，也处于本月3594.80至3881.20区间的偏低位置，日内自3708.00回落至3658.70显示上攻动能转弱。外部观点一方面称3670下方偏空，另一方面也有区间偏多的判断，且其现货低位3640至3650低于本站COMEX低点3657.50，点位判断以本站数据为准。守住3657.50意味着低位仍有承接，跌破则3600与3594.80的重要性上升；收复3673.70后才需重新评估至3708.00的空间。",
+    "risks": "若PCE明显降温、美元快速走软或地缘避险升温，金价可能快速收复3673.70并向3708.00反弹。反之，加息预期再升温也可能使3657.50失守后波动放大。",
+    "watch": "今夜至明晨重点看美国PCE数据如期公布时的结果、美联储官员表态及美元走向，并观察3670至3673.70能否被收复。3657.50若被有效跌破，需紧盯3600整数关口与本月低3594.80附近的反应。"
   },
   {
     "product": "copper",
     "trend": "震荡偏多",
     "trendBg": "var(--copper-accent)",
-    "key": "5.47",
-    "support": "5.43 / 5.19",
-    "resistance": "5.51 / 5.64",
-    "analysis": "美精铜维持震荡偏多，12月18日收于5.45美元，日涨0.71%、周涨1.13%，最新小时区间为5.45—5.47美元，价格仍处本周区间上部。今夜以5.47美元为多空分水岭，上方先看昨日与本周共同高点5.51美元，突破后再看本月高点5.64美元。下方支撑为5.43美元的昨日低点和5.19美元的本周及本月低点，但两者之间还需留意外部观点给出的5.3536美元中间位置。",
-    "fundamental": "中国11月精炼铜进口达32.209万吨并创14个月新高，刚果45家铜钴企业出口被海关扣留且中国现货溢价创纪录，区域实物供应偏紧对铜价形成支撑。空头回补也放大了上行波动，但COMEX铜库存高达82.3万吨且全球可见库存高度集中于美国，供应过剩预期限制追高空间。中国主要地区铜库存单周增加2.08万吨至7万吨上方，显示近端需求信号仍有分化。",
-    "technical": "5.45美元收盘接近本周5.19—5.51美元区间上沿，5.47美元既是昨日高低点中点，也是最新日内累计高点，能否站稳将决定上行动能是否延续。若突破5.51美元，技术空间指向5.64美元；若跌破5.43美元，则先考验外部观点所列5.3536美元，再看5.19美元。外部观点以5.4839美元为枢轴并偏空，且有消息称当日铜价下跌，与本站日涨0.71%的口径存在分歧，本文以本站5.45美元收盘、5.51美元高点为准，同时把5.4839美元作为上方中间观察位。",
-    "risks": "高库存与中国库存回升若持续发酵，5.51美元附近的冲高可能迅速转弱。圣诞短周流动性偏低时，关税或跨地区套利格局变化也可能放大COMEX铜的跳空波动。",
-    "watch": "今夜重点观察5.47美元和5.4839美元能否被突破，以及5.51美元双高压力是否有效。后续还需跟踪COMEX库存、中国现货溢价与地区库存变化，以及刚果被扣留铜钴出口是否恢复。"
+    "key": "5.484",
+    "support": "5.46 / 5.19",
+    "resistance": "5.55 / 5.64",
+    "analysis": "精铜收5.510、涨2.31%，欧盘累计在5.480至5.520运行且18时小时低点为5.490，美盘累计暂空缺，今夜判断为震荡偏多。价格守在关键位5.484上方时，仍有测试本周高5.550及本月高5.640的可能；若跌回5.460下方，偏多结构将明显转弱。",
+    "fundamental": "智利Los Bronces铜矿暂停运营、华东库存锐减及现货升水走高，强化了近端供应偏紧预期。另一面，国内铜库存累积、加工费连续七周回升且中国下游需求疲弱，加上美国关税不确定性，限制了铜价持续上行的基本面一致性。",
+    "technical": "现价5.510接近本周高5.550，并位于本月5.190至5.640区间的偏上位置，欧盘窄幅守高显示短线动能偏强。外部观点将5.4839列为枢轴但标注偏空，与本站当日上涨2.31%及收盘站上该枢轴的事实存在分歧，故以本站价格为准；同时小时累计低5.480高于日线低5.460，支撑判断采用更低的5.460。突破5.550后上方看5.640，跌破5.484则先检验5.460。",
+    "risks": "中国需求与库存压力若再度成为主导，价格跌破5.460后可能扩大回落。供应扰动若升级，突破5.640后波动也可能快速放大，外部观点提及的5.700将成为下一观察位。",
+    "watch": "今夜美盘观察5.550能否突破并向5.640延伸，同时盯住5.484与5.460的守稳情况。明晨前还需留意Los Bronces停产进展、中国库存与需求消息及美国关税相关表态。"
   },
   {
     "product": "oil",
-    "trend": "震荡偏多",
+    "trend": "震荡",
     "trendBg": "var(--oil-accent)",
-    "key": "80.69",
-    "support": "79.85 / 75.57",
-    "resistance": "81.53 / 82.05",
-    "analysis": "美原油维持震荡偏多，12月18日收于80.69美元，虽日跌1.01%，但周涨4.52%，最新小时区间80.91—81.12美元仍位于关键位上方。今夜以80.69美元为多空分水岭，上方压力依次为81.53美元的昨日高点和82.05美元的本周高点。下方先看79.85美元的昨日低点，若进一步走弱，外部观点所列77.78—79.07美元支撑带及75.57美元的本周和本月低点将依次受到考验。",
-    "fundamental": "EIA数据显示截至12月11日当周美国原油库存减少207.4万桶，油轮遇袭又抬升了西亚运输中断的风险溢价，对WTI形成短期支撑。不过海湾出口尚未大幅中断，且远月合约大幅贴水，说明市场尚未确认长期实物短缺。IEA下调2027年全球供应过剩预估，但EIA仍预计全球库存增长，基本面并非单边偏紧。",
-    "technical": "80.69美元既是昨日收盘，也是昨日79.85—81.53美元区间的中点，最新小时低点80.91美元高于该位置，短线结构仍偏强。价格尚未突破81.36美元的日内累计高点和81.53美元的昨日高点，只有越过后者，才更可能测试82.05美元的本周高点。若跌回80.69美元下方并失守79.85美元，外部观点所列77.78—79.07美元区域将成为下一道观察带。",
-    "risks": "若运输受阻未扩大或地缘风险溢价快速消退，油价可能回吐本周涨幅并跌破79.85美元。圣诞短周流动性下降也会放大库存数据和地缘消息造成的双向波动。",
-    "watch": "今夜至明晨重点观察81.53美元和82.05美元能否被突破，以及80.69美元、80美元整数关口和79.85美元能否守住。后续需跟踪下一次EIA原油库存、油轮安全与海湾出口是否出现实质中断。"
+    "key": "80.76",
+    "support": "80.19 / 80.00",
+    "resistance": "81.47 / 82.00",
+    "analysis": "美原油收81.00、跌0.31%，欧盘累计低80.19，18时小时区间回升至80.37至80.96，美盘累计暂空缺，今夜判断为震荡。价格位于关键位80.76上方但未突破日内及本周高81.47，站上81.47后上方看82.00，跌破80.19则先看80.00整数关口。",
+    "fundamental": "霍尔木兹与中东供应风险、布伦特站上90美元的资讯，以及OPEC+可能延长220万桶/日减产的报道，为WTI提供风险溢价支撑。但EIA对2027年供应过剩的预期、供应恢复担忧和强美元仍构成远端压力，利多与利空相互抵消。",
+    "technical": "现价81.00略高于本周80.19至81.47区间中点80.83，处于本月75.57至88.09区间的中部，欧盘自低位修复但尚未突破81.47。外部观点给出80.76枢轴及82附近压力，与本站高低点大体衔接；其提及的80.35价格低于本站收盘81.00，时点与来源差异下以本站数据为准。守住80.76维持区间偏稳，跌破80.19并失守80.00则转弱信号增强。",
+    "risks": "地缘冲突升级或减产延长确认可能推动价格快速突破82.00。库存或供应过剩消息占上风时，跌破80.00后下行波动也可能放大。",
+    "watch": "今夜至明晨关注EIA库存或供应展望如有更新、OPEC+减产延长是否得到确认，以及霍尔木兹和中东局势进展。价位上重点看81.47至82.00能否突破，以及80.76和80.19能否守住。"
   }
 ];
 function renderBriefings(list, elId, when, keyPrefix){
@@ -492,8 +492,69 @@ function renderBriefings(list, elId, when, keyPrefix){
   document.getElementById(elId).innerHTML = bfHtml;
 }
 renderBriefings(BRIEFINGS_MORNING, "briefingsMorning", "2026-12-21 早间研判", "brief-am-");
-renderBriefings(BRIEFINGS_EVENING, "briefingsEvening", "2026-12-20 晚间研判", "brief-pm-");
+renderBriefings(BRIEFINGS_EVENING, "briefingsEvening", "2026-12-21 晚间研判", "brief-pm-");
 var NEWS = [
+  {
+    "title": "市场押注美联储1月再加息，黄金面临3600美元考验",
+    "cat": "美联储/美元",
+    "source": "www.kvbmb.com",
+    "url": "https://www.kvbmb.com/en/insights/market-analysis/115844",
+    "products": [
+      "gold"
+    ],
+    "imp": "重大",
+    "summary": "现货黄金上周收于每盎司约3657美元附近，周跌约2%，连续第二周下跌。美元升至21个月高位、美债收益率上行，交易员预计美联储1月再次行动的概率达85%，本周公布的PCE通胀数据成为关键验证点。",
+    "impact": "利空美黄金，加息预期和实际利率上升会提高持有无息黄金的机会成本；若PCE降温并降低1月加息概率，金价才有望获得喘息。"
+  },
+  {
+    "title": "现货金横盘静待美国PCE，美元指数徘徊21个月高位附近",
+    "cat": "美联储/美元",
+    "source": "feng.ifeng.com",
+    "url": "https://feng.ifeng.com/c/8z2M6Uu7j86",
+    "products": [
+      "gold"
+    ],
+    "imp": "重大",
+    "summary": "12月21日现货黄金微跌0.04%至每盎司3656.27美元，美国黄金期货下跌0.1%至3673.35美元。美元指数小涨至106.31，此前已连续八周走高并触及21个月高位；市场等待北京时间12月23日21时30分公布的美国11月PCE物价指数及三季度GDP终值。",
+    "impact": "PCE公布前对美黄金偏利空，强美元和高利率预期压制买盘；若PCE低于预期并削弱加息预期，则可能转为利多并引发反弹。"
+  },
+  {
+    "title": "智利下令暂停Los Bronces铜矿运营，铜价重返12000美元上方",
+    "cat": "铜矿供应",
+    "source": "www.brecorder.com",
+    "url": "https://www.brecorder.com/news/amp/40454604",
+    "products": [
+      "copper"
+    ],
+    "imp": "重大",
+    "summary": "智利下令英美资源旗下Los Bronces铜矿暂停运营10天，推动LME三个月期铜上涨1.41%至每吨12125美元，盘中最高触及12180美元，为12月10日以来最高。华尔街股市回升也对铜价形成支持。",
+    "impact": "利多精铜，矿山停产会加剧精矿和精炼铜供应紧张预期，并可能带动COMEX铜跟随LME走高。"
+  },
+  {
+    "title": "报道称OPEC+延长220万桶/日减产至2027年3月",
+    "cat": "OPEC",
+    "source": "caddywalk.com",
+    "url": "https://caddywalk.com/blog/oil-prices-jump-6-percent-as-opec-plus-extends-output-cuts-into-spring-december-2026/",
+    "products": [
+      "oil"
+    ],
+    "imp": "重大",
+    "summary": "报道称OPEC及其盟友在维也纳同意将每日220万桶的减产延长至2027年3月，国际油价当日大涨6.2%。不过阿联酋获准自2月起增产30万桶/日，哈萨克斯坦也因超产18万桶/日受到警告；该报道的油价报价与当日其他布伦特约90.5美元的报道不一致，仍需官方确认。",
+    "impact": "若减产延长得到确认，将显著利多美原油，因供应收紧预期会抬升WTI价格中枢；个别成员增产和超产则会削弱利多幅度。"
+  },
+  {
+    "title": "中东袭击推升供应风险，布伦特原油站上90美元",
+    "cat": "地缘",
+    "source": "theprimebrief.net",
+    "url": "https://theprimebrief.net/article/brent-oil-tops-90-middle-east-attacks-shipping-risks",
+    "products": [
+      "oil",
+      "gold"
+    ],
+    "imp": "重大",
+    "summary": "12月21日布伦特原油期货上涨0.6%至每桶90.53美元，延续上周约6%的涨势；WTI 2月合约上涨0.6%至81.19美元。霍尔木兹海峡和红海曼德海峡附近的敌对行动升级，重新引发市场对原油运输和供应中断的担忧。",
+    "impact": "明显利多美原油，地缘风险溢价可能继续支撑WTI；避险情绪对美黄金也有潜在利多，但油价上涨推升通胀预期会部分抵消这一作用。"
+  },
   {
     "title": "PCE与GDP终值临近，黄金圣诞周面临加息预期考验",
     "cat": "美联储/美元/通胀",
@@ -644,53 +705,64 @@ var NEWS = [
     "impact": "明显利多美原油：运输遇袭推高供应中断风险溢价，库存下降又强化现货偏紧预期。对黄金也有避险利多，但可能被美元和美债收益率上升部分抵消。"
   },
   {
-    "title": "日本与欧洲央行同步加息，全球紧缩压低金价",
-    "cat": "全球央行/美元",
-    "source": "tradersunion.com",
-    "url": "https://tradersunion.com/news/commodities/show/4768829-gold-prices-fall/",
+    "title": "申万早评：铜精矿偏紧但中国下游需求疲弱",
+    "cat": "中国需求",
+    "source": "m.sywgqh.com.cn",
+    "url": "https://m.sywgqh.com.cn/h5/research_news/shenwan_news/132503.html",
     "products": [
-      "gold",
       "copper"
     ],
-    "imp": "重大",
-    "summary": "日本央行将利率上调至1.5%的31年高位，欧洲央行亦加息至2.75%，强化全球货币紧缩趋势。现货黄金下跌1.16%至3652.04美元/盎司，2027年2月黄金期货下跌1.75%。",
-    "impact": "利空美黄金，并对精铜构成压力：全球利率上行与美元走强同时压制贵金属估值和工业金属需求预期，铜价更易受风险偏好回落拖累。"
+    "imp": "重要",
+    "summary": "申银万国期货称铜夜盘主力合约收涨0.50%，精矿供应延续紧张、冶炼利润处于盈亏边缘且冶炼产量环比回落。但光伏和风电新增装机、汽车产销及地产均负增长，家电排产微降，美联储加息和下游疲弱使铜价趋势偏弱。",
+    "impact": "对精铜整体偏利空，中国需求走弱和宏观紧缩的影响可能盖过精矿紧张；若冶炼减产扩大，则会转为阶段性利多。"
   },
   {
-    "title": "通胀黏性推高美联储再加息预期，黄金面临连续第二周下跌",
+    "title": "霍尔木兹风险与EIA 2027年供应过剩预期拉锯油价",
+    "cat": "EIA/地缘",
+    "source": "brokershub.co",
+    "url": "https://brokershub.co/en/cms/wti-brent-crude-strait-of-hormuz-risk-vs-eia-2027-surplus-futures-cfd-sizing",
+    "products": [
+      "oil"
+    ],
+    "imp": "重要",
+    "summary": "进入圣诞假期缩短的交易周，霍尔木兹海峡附近油轮和中东能源港口遭袭，推动布伦特升至每桶约90.53美元，WTI升至81.19至81.74美元区间。与此同时，EIA对2027年供应过剩的预期对远期油价形成压制。",
+    "impact": "近端利多、远端利空美原油：地缘风险抬升即期WTI风险溢价，但2027年过剩预期可能限制远月合约和持续上涨空间。"
+  },
+  {
+    "title": "国内铜库存明显累积，铜精矿加工费连续七周回升",
+    "cat": "铜库存",
+    "source": "worldattention.com",
+    "url": "https://worldattention.com/wire/4503599627445027?section=finance&topic=commodities",
+    "products": [
+      "copper"
+    ],
+    "imp": "重要",
+    "summary": "国金证券称国内铜库存累积明显，铜精矿加工费TC已连续七周上升，低库存逻辑被削弱。LME铜价下跌1.12%，同时进口窗口仍保持打开。",
+    "impact": "利空精铜，库存累积和加工费回升意味着精矿及精炼铜紧张程度缓解，进口流入也可能增加国内供应压力。"
+  },
+  {
+    "title": "华东两地铜库存锐减，现货升水走高",
+    "cat": "铜库存",
+    "source": "news.metal.com",
+    "url": "https://news.metal.com/newscontent/V67MG5XKMZQDRB2WGCZ7JRQ7NOCMXXJWGMFFKVI-sharp-inventory-drawdowns-in-two-east-china-regions-tighten-available-supplies-pushing-spot-premiums-higher-smm-shfe-copper-spot",
+    "products": [
+      "copper"
+    ],
+    "imp": "重要",
+    "summary": "SMM数据显示上海和江苏铜阴极社会库存大幅下降，可用供应趋紧并推高现货升水。进口铜到货延迟、国内发运受天气影响，导致补库不足，而下游仍存在刚性需求。",
+    "impact": "短线利多精铜，区域现货紧张和升水上升显示近端供需偏紧，可能支撑COMEX铜价并收窄跌幅。"
+  },
+  {
+    "title": "美元走软支撑金价反弹，市场等待美国通胀数据",
     "cat": "美联储/美元",
     "source": "www.reuters.com",
-    "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
+    "url": "https://www.reuters.com/world/india/gold-rises-softer-dollar-ahead-key-us-inflation-data-2026-12-21/",
     "products": [
       "gold"
     ],
-    "imp": "重大",
-    "summary": "现货黄金亚洲早盘下跌0.2%至3686.95美元/盎司，2月美国黄金期货下跌0.7%至3706.40美元/盎司。持续通胀令市场预期美联储进一步加息，CME FedWatch显示交易员认为1月加息概率达84%。",
-    "impact": "利空美黄金：加息预期推高美元与实际利率、提高持有无息黄金的机会成本；若1月加息概率继续上升，金价反弹空间将受压。"
-  },
-  {
-    "title": "伊朗袭击霍尔木兹海峡油轮，WTI升破80美元且美国原油库存下降",
-    "cat": "地缘/EIA库存",
-    "source": "www.mitrade.eu",
-    "url": "https://www.mitrade.eu/insights/news/live-news/article-2-2323365-20261218",
-    "products": [
-      "oil"
-    ],
-    "imp": "重大",
-    "summary": "WTI周五亚洲早盘升至约80.35美元/桶，连续第二天上涨。伊朗伊斯兰革命卫队称单日有4艘油轮在霍尔木兹海峡附近触雷，同时EIA数据显示截至12月11日当周美国原油库存减少207.4万桶。",
-    "impact": "明显利多美原油：航运袭击抬升供应中断风险溢价，库存下降又强化现货偏紧预期，短线易推动WTI继续上冲，但消息缓和时也可能快速回吐溢价。"
-  },
-  {
-    "title": "霍尔木兹油轮遇袭叠加美国库存意外下降，WTI逼近80美元",
-    "cat": "地缘/EIA库存",
-    "source": "www.tradingnews.com",
-    "url": "https://www.tradingnews.com/news/wti-79-85-eyes-82-30-brent-87-75-targets-92-usd-as-tanker-strikes-lift-crude-off-4-month-lows",
-    "products": [
-      "oil"
-    ],
-    "imp": "重大",
-    "summary": "WTI上涨1.9%至79.85美元/桶，布伦特上涨1.8%至87.75美元/桶，两者均较周二低点反弹约5%。美国原油库存减少210万桶至4.225亿桶，为六周来首次下降且与市场预期增加相反；12月13日霍尔木兹海峡仅有1次通行，远低于危机前日均85次。",
-    "impact": "利多美原油：关键航道通行近乎停滞直接威胁出口供应，库存意外下降又确认现货趋紧，短线供应风险溢价可能继续上升。"
+    "imp": "重要",
+    "summary": "周一现货黄金上涨0.5%至每盎司3673.54美元，此前一周下跌近2%；美国2月黄金期货上涨0.4%至3691.50美元。美元自近期高位小幅回落，使以美元计价的黄金对海外买家更便宜。",
+    "impact": "短线利多美黄金，美元走软直接降低非美买家成本；但美联储明年继续加息的预期仍限制反弹空间。"
   },
   {
     "title": "中国精炼铜进口升至14个月高位，COMEX铜周五小跌",
@@ -1037,102 +1109,30 @@ var NEWS = [
     "impact": "利多精铜：中国现货偏紧和升水走高显示实物需求承接较强，通常会通过跨市套利与情绪传导支撑COMEX铜。"
   },
   {
-    "title": "AI交易提振铜需求，LME价差仍显示历史性挤仓后的供应紧张",
-    "cat": "铜库存/供应",
-    "source": "www.moneycontrol.com",
-    "url": "https://www.moneycontrol.com/news/business/commodities/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking-14106693.html",
-    "products": [
-      "copper"
-    ],
-    "imp": "重要",
-    "summary": "铜价有望录得周线上涨，AI交易复苏改善工业金属需求前景，并抵消市场对进一步货币紧缩的担忧。LME铜稳定在11980美元/吨附近，即使LME已三次干预历史性挤仓，价差仍显示供应问题。",
-    "impact": "利多精铜：近月供应紧张与AI相关需求预期共同支撑铜价，价差不修复意味着空头仍面临逼仓和回补风险。"
-  },
-  {
-    "title": "美元指数有望连续第八周上涨，黄金买盘持续受抑",
-    "cat": "美联储/美元",
-    "source": "www.fxstreet.com",
-    "url": "https://www.fxstreet.com/news/gold-heads-for-second-straight-weekly-loss-amid-hawkish-fed-outlook-202612181107",
-    "products": [
-      "gold"
-    ],
-    "imp": "重要",
-    "summary": "现货黄金周五交投于3653美元/盎司附近，当日下跌1.40%，并可能连续第二周收跌。美元在前一日回落后重新走强，美元指数有望连续第八周上涨，鹰派美联储前景抑制黄金买兴。",
-    "impact": "利空美黄金：美元持续走强提高非美元买家的购金成本，叠加高利率预期，金价短线仍以承压和反弹受阻为主。"
-  },
-  {
-    "title": "刚果45家生产商暂停出口，铜供应收紧支撑价格",
-    "cat": "铜矿供应",
-    "source": "kalkine.co.uk",
-    "url": "https://kalkine.co.uk/news/general-news/what-lifted-copper-off-a-one-year-low-and-how-freeport-mcmoran-nysefcx-and-antofagasta-lseanto-are-positioned",
-    "products": [
-      "copper"
-    ],
-    "imp": "重要",
-    "summary": "COMEX铜12月18日交投于5.39美元/磅附近，此前已从一年低点反弹，LME三月铜12月17日在11729至12009美元/吨之间波动。刚果45家生产商临时暂停出口，使本周供应趋紧并支撑铜价。",
-    "impact": "利多精铜：出口暂停直接减少可流通货源，若持续时间延长，冶炼与贸易环节补库需求可能进一步抬升现货溢价和期货价格。"
-  },
-  {
-    "title": "OPEC秘书长称暂无供应过剩迹象，油铜反弹而黄金承压",
-    "cat": "OPEC/地缘",
-    "source": "finance.sina.cn",
-    "url": "https://finance.sina.cn/china/gjcj/2026-12-17/detail-inkektai7433756.d.html",
+    "title": "2027年展望：能源供给扰动或减弱，黄金修复取决于美国核心通胀",
+    "cat": "宏观展望/地缘",
+    "source": "cj.sina.com.cn",
+    "url": "https://cj.sina.com.cn/articles/view/2299163722/890a744a00102jawz",
     "products": [
       "oil",
-      "copper",
-      "gold"
-    ],
-    "imp": "重要",
-    "summary": "波斯湾船舶袭击与布伦特RSI跌破30后的超卖修正共同推动油价反弹，布伦特收于86美元附近。OPEC秘书长表示“绝对没有”供应过剩即将到来的迹象，EIA原油库存亦减少210万桶；铜价受科技股及进口供应担忧支撑，金价则因美元走强和美国消费稳健强化加息预期而下跌。",
-    "impact": "利多美原油和精铜、利空美黄金：OPEC口径与地缘风险支撑原油风险溢价，铜受需求情绪和供应担忧提振，黄金则继续受强美元及加息预期压制。"
-  },
-  {
-    "title": "上海非注册铜供应稀缺，现货升水大幅走高",
-    "cat": "中国现货/铜供应",
-    "source": "news.metal.com",
-    "url": "http://news.metal.com/newscontent/MJLDOCCMQCPOCADTN2KGQNP2YXVF4N45CURDUAQ-scarce-non-registered-copper-supply-drives-shanghai-spot-premiums-sharply-higher-smm-copper-morning-meeting-summary",
-    "products": [
+      "gold",
       "copper"
     ],
-    "imp": "重要",
-    "summary": "SMM称上海市场非注册铜供应稀缺，推动现货升水 sharply 上升；隔夜LME铜收涨0.13%，上期所主力2701合约收涨0.56%，两者均受空头回补推动。中东局势及伊拉克油轮遇袭消息仍令市场情绪不稳。",
-    "impact": "利多精铜：中国现货可交割资源偏紧和升水走高显示近端供应压力，可能通过进口需求与套利关系支撑COMEX铜价。"
+    "imp": "一般",
+    "summary": "分析认为2026年霍尔木兹断航等能源供给冲击推高油价，而金融条件收紧和中国内需偏弱压制贵金属及铜等品种。若2027年地缘冲突不再升级，油气供给扰动有望减弱、能源价格中枢回落；黄金修复取决于美国核心通胀能否持续降温，铜则还需消化中游库存。",
+    "impact": "中期偏利空美原油，供给风险溢价消退会压低WTI；对美黄金为条件性利多，对精铜则偏利空直至库存消化和中国需求改善。"
   },
   {
-    "title": "美元回落推动金价反弹至3695美元附近，但鹰派预期限制涨幅",
+    "title": "金价年内跌约15%，料创2013年以来最差年度表现",
     "cat": "美联储/美元",
-    "source": "www.fxstreet.com",
-    "url": "https://www.fxstreet.com/news/gold-rebounds-to-near-3-700-on-weaker-us-dollar-hawkish-fed-expectations-cap-gains-202612172320",
+    "source": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/news/business/markets/gold-prices-head-for-worst-year-since-2013-down-15-as-strong-dollar-rate-hikes-weigh-14108030.html",
     "products": [
       "gold"
     ],
-    "imp": "重要",
-    "summary": "XAU/USD自两周低点反弹至3695美元附近，美元从21个月高点回落并出现空头回补。美国11月零售销售环比持平，不过市场对美联储明年进一步加息的预期仍可能限制金价上行。",
-    "impact": "短线利多美黄金：美元走弱降低非美元买家的购金成本并触发回补；但加息预期未消退，中期仍构成利空和反弹上限。"
-  },
-  {
-    "title": "中国冶炼厂拟减产，铜市2027年过剩预期面临变数",
-    "cat": "铜供应/冶炼",
-    "source": "www.cruxinvestor.com",
-    "url": "https://www.cruxinvestor.com/posts/smelter-losses-put-coppers-2027-surplus-in-doubt-at-a-one-year-low",
-    "products": [
-      "copper"
-    ],
-    "imp": "重要",
-    "summary": "LME三个月铜12月15日触及11490.50美元/吨，为2025年12月以来最低，并较9月纪录高点14694美元下跌逾20%。ICSG预计2027年精炼铜过剩将由2026年的10.4万吨扩大至36.8万吨，但中国大型冶炼厂已提出至少削减10%设计产能，冶炼亏损使过剩预测受到质疑。",
-    "impact": "中短期对精铜偏利多：若减产真正落地，精炼供应将低于原预测并支撑价格；但36.8万吨的过剩基线仍是中期利空，关键在减产执行程度。"
-  },
-  {
-    "title": "EIA原油库存意外减少210万桶，战略储备同步大降",
-    "cat": "EIA库存",
-    "source": "gazewire.com",
-    "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/oil-posts-best-session-in-two-weeks-as-u-s-crude-stocks-fall",
-    "products": [
-      "oil"
-    ],
-    "imp": "重要",
-    "summary": "EIA数据显示，截至12月11日当周，美国不含战略石油储备的商业原油库存减少210万桶至4.225亿桶。包括战略储备在内的总库存减少600万桶至6.856亿桶，其中战略储备单周减少400万桶；油价当日大幅上涨。",
-    "impact": "利多美原油：商业库存意外去化显示短期供需偏紧，战略储备同步下降也削弱了应对供应中断的缓冲能力。"
+    "imp": "一般",
+    "summary": "现货黄金上涨0.3%至每盎司3668.10美元，投资者等待美国通胀数据以判断美联储2027年加息路径。尽管当日企稳，金价2026年仍累计下跌约15%，强美元和利率上升持续构成压力。",
+    "impact": "中长期偏利空美黄金，美元和利率上行趋势未扭转前，反弹更容易遭遇抛压；通胀明显降温是趋势反转的关键条件。"
   },
   {
     "title": "智利铜矿停产或延长，伊拉克向美国企业开放油田",
